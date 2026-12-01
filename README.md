@@ -40,7 +40,7 @@ Each module note includes:
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/YOUR_USERNAME/cisco-ccna-lab-notes.git
+git clone https://github.com/garje-01/cisco-ccna-lab-notes.git
 cd cisco-ccna-lab-notes
 ```
 
