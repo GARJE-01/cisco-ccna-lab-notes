@@ -1,4 +1,20 @@
-# 🖥️ Cisco CCNA Lab Notes (200-301)
+<h1 align="center">🖥️ Cisco CCNA Lab Notes (200-301)</h1>
+
+<p align="center">
+  <b>A hands-on lab revision guide covering all 24 modules.</b>
+</p>
+
+<p align="center">
+  <a href="https://github.com/garje-01/cisco-ccna-lab-notes/stargazers"><img src="https://img.shields.io/github/stars/garje-01/cisco-ccna-lab-notes?style=for-the-badge&labelColor=555555&color=007ec6" alt="Stars"></a>
+  <a href="https://github.com/garje-01/cisco-ccna-lab-notes/commits/main"><img src="https://img.shields.io/github/last-commit/garje-01/cisco-ccna-lab-notes?style=for-the-badge&labelColor=555555&color=6aaa00" alt="Last Commit"></a>
+  <img src="https://img.shields.io/github/repo-size/garje-01/cisco-ccna-lab-notes?style=for-the-badge&labelColor=555555&color=007ec6" alt="Repo Size">
+</p>
+
+<p align="center">
+  <i>Step-by-step configs • Command explanations • Comparison tables • Common gotchas • Key takeaways</i>
+</p>
+
+---
 
 > **Personal lab notes** based on the **Cisco CCNA Lab Guide v200-301** by **Neil Anderson** (Flackbox).  
 > These are structured, hands-on notes covering every lab module — written for active revision, exam prep, and real-world reference.
@@ -141,8 +157,6 @@ If you find this repo useful, please ⭐ star it and consider supporting Neil An
 | 22 | [🔐 Cisco Device Security](modules/33-1-Device-Security.md) | Enable secret, SSH, VTY ACL, console, NTP, banners |
 | 23 | [📊 Network Device Management](modules/34-Network-Device-Management.md) | SNMP communities, Syslog, severity levels |
 | 24 | [📶 Wireless Fundamentals Configuration](modules/37-Wireless-Fundamentals.md) | WLC, CAPWAP, Lightweight APs, RADIUS, WPA2, DHCP scopes |
-
----
 
 ---
 
