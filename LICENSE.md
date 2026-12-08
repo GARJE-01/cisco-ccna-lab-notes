@@ -4,7 +4,7 @@
 
 
 
-Copyright (c) 2025 Mayur Balasaheb Garje
+Copyright (c) 2025 Mayur Garje
 
 These notes are personal study materials based on the Cisco CCNA Lab Guide v200-301
 by Neil Anderson (Flackbox). The original lab guide is free and available at:
